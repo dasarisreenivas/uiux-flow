@@ -1,0 +1,5 @@
+# color
+
+Map surface layers (canvas, default, elevated, inset, overlay), content (primary, secondary, muted, inverse, link), actions (primary, secondary, destructive and their states) and status (info, success, warning, error) as needed. Reuse roles rather than multiplying near-identical values.
+Use categorical colors for independent groups, sequential for magnitude and diverging only around a meaningful midpoint. Pair color with labels, line styles or markers. Keep the same series identifiable across filters. Test density, forced colors and dark surfaces with borders where shadows vanish. Verify actual rendered pairs, including focus and image failure.
+Assign roles by reading priority and brand context. Sample imagery for an accent and test it against a contrasting neutral direction. Check the palest and darkest possible image behind overlays, including transitions and failures. Add an opaque backing where contrast is uncertain. Reserve a separate signal for urgent or unavailable states. Verify meaning survives grayscale.

@@ -1,0 +1,10 @@
+{
+  "name": "uiux-flow",
+  "interface": {"displayName": "UIUX Flow"},
+  "plugins": [{
+    "name": "uiux-flow",
+    "source": {"source": "local", "path": "./plugins/uiux-flow"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Design"
+  }]
+}

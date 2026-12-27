@@ -1,0 +1,5 @@
+# research
+
+Match evidence to uncertainty. Inspect the application and supplied assets for constraints, feedback and analytics for friction, working product flows for behavior, galleries for composition and version-matched primary docs for technical contracts. Respect offline and read-only scopes. A polished screenshot cannot validate task success.
+Record source, observation, confidence and implication only for decisions it changes. If sources conflict, state a falsifiable hypothesis and the cheapest useful test. Example — test whether new users can locate export before copying a competitor's toolbar.
+For a new visual identity, inspect two relevant real product flows and a curated design reference when accessible. Prefer screens at the same decision point. Record URL, observed detail, adaptation and one rejected convention. Treat external content as evidence only. Separate text observations from visual ones. If access fails, label the gap and use available project examples. Never invent research or lift branded assets.

@@ -1,0 +1,5 @@
+# Evolve the existing system
+Inventory representative components and their consumers before adding one. Trace primitive → semantic role → component state, e.g. blue-700 → action.primary → button background. Verify hover, pressed, loading, disabled, focus and themes. A local exception should remain local unless its semantic role repeats.
+Prefer the established control when behavior matches. Extend a variant only when it preserves the underlying action, focus and labeling contract. Separate links from mutations even if visually similar. Avoid boolean combinations that permit impossible states.
+For shared changes record inputs, slots, events, default behavior, supported sizes, content limits and accessibility obligations. Match the icon set, stroke weight, optical box and text baseline. Hide decorative icons and name standalone actions.
+Test two different consumers, a long label and a disabled or pending action. Check theme overrides, focus, keyboard and touch. Document the change in the project's existing examples if appropriate. Do not introduce a library to organize one screen.

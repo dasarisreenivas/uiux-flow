@@ -1,0 +1,5 @@
+# typography
+
+Build roles from actual reading distances and density. For example a desktop console might start with 14/20 rows, 18/24 group headings and 30/38 titles. Change these when the script, viewport or task warrants it. Reduce competing weights before adding a family. Tune prose measure by reading a full paragraph and comparing scan distance with a narrower alternative.
+Inspect line breaks, negative values, currencies, mixed scripts, multiline errors and 200% text. Keep distinguishing content visible. Test variable width and optical size only when the file supports them. Check the fallback with fonts blocked. A familiar brand face wins over novelty when it works.
+Use the font selection guidance in style.md. Compare the longest real title, a price, mixed-script labels and a narrow action. Judge cap height and baseline alignment beside icons at rendered size. Tune tracking by role. Keep expressive cuts for short headlines. Align changing figures with tabular numbers. Check fallback metrics before accepting a tight fit.

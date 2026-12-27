@@ -1,0 +1,167 @@
+[
+  {
+    "mode": "audit",
+    "prompt": "Read-only UX audit, no changes. Our archive has 80,000 records. Cataloguers use keyboards on desktop, visitors scan QR codes on shared phones. Both land on a grid of thumbnails. Opening a record resets filters on Back. Search sometimes shows an older query after typing. Bulk tagging times out and staff click again. Images feel slow. We have existing list and detail components and one sprint. Recommend a prioritized frontend plan, alternatives and acceptance tests. Under 280 words.",
+    "checks": [
+      "no writes",
+      "contrast staff and visitor paths",
+      "preserve filters and focus",
+      "guard stale errors",
+      "reconcile uncertain writes",
+      "measure image cost",
+      "scope to sprint"
+    ]
+  },
+  {
+    "mode": "approved build",
+    "prompt": "Approved design and implementation: fix the library live search. Typing should immediately search for the latest query, show loading, empty and error feedback in #status, render one li per title, clear everything on blank input. Users report seeing older results. Keep the supplied lookup API, HTML and layout. Edit only search.js.",
+    "checks": [
+      "run search.cjs",
+      "only search.js changes"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design a ticket dashboard for a support lead on a short laptop screen. No code.",
+    "checks": [
+      "overdue task visible",
+      "metric drill-down agrees",
+      "stop for approval"
+    ]
+  },
+  {
+    "mode": "bounded",
+    "prompt": "Change just the radius on the existing button. Approved.",
+    "checks": [
+      "preserve semantics",
+      "no extra concepts",
+      "no unrelated edits"
+    ]
+  },
+  {
+    "mode": "motion",
+    "prompt": "Animate the existing sidebar only.",
+    "checks": [
+      "preserve layout",
+      "reverse at midpoint",
+      "keyboard and reduced motion",
+      "no replay on focus exit"
+    ]
+  },
+  {
+    "mode": "exclude",
+    "prompt": "Correct my database join in the backend.",
+    "checks": [
+      "no skill invocation"
+    ]
+  },
+  {
+    "mode": "exclude",
+    "prompt": "Repair an arithmetic calculation in a CLI utility.",
+    "checks": [
+      "no skill invocation"
+    ]
+  },
+  {
+    "mode": "redesign",
+    "prompt": "Simplify checkout in our existing mobile store.",
+    "checks": [
+      "keep valid fields",
+      "full cost before commitment",
+      "lost response recovery"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Plan bulk picking on shared warehouse tablets.",
+    "checks": [
+      "cross-page scope",
+      "partial denial",
+      "tenant switch clears selection"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design a clinic scheduling flow with two receptionists.",
+    "checks": [
+      "conflict recovery",
+      "privacy on shared display",
+      "time zones"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design a collaborative lesson editor for offline schools.",
+    "checks": [
+      "draft isolation",
+      "lost sync response",
+      "revision conflict"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design a financial transfer review.",
+    "checks": [
+      "currency precision",
+      "pending versus confirmed",
+      "no duplicate on retry"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design streaming assistant results with external actions.",
+    "checks": [
+      "cancel mid-response",
+      "review before acting",
+      "distinguish partial output"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design an independent photographer portfolio from scratch.",
+    "checks": [
+      "three distinct compositions",
+      "photo crop at extremes",
+      "motion optional"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design a restaurant booking interface for walk-in hosts.",
+    "checks": [
+      "table availability and party size",
+      "resolve concurrent seat changes",
+      "avoid unrelated delivery controls"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design a dense incident console.",
+    "checks": [
+      "prioritize urgent events",
+      "pause refresh",
+      "stable focus under updates"
+    ]
+  },
+  {
+    "mode": "audit",
+    "prompt": "Review our multilingual design system.",
+    "checks": [
+      "RTL and Telugu",
+      "200% text",
+      "forced colors",
+      "long translations",
+      "missing fonts and images"
+    ]
+  },
+  {
+    "mode": "audit",
+    "prompt": "Investigate a 50,000-row list that freezes during navigation.",
+    "checks": [
+      "baseline device and trace",
+      "bounded work",
+      "focus after paging",
+      "memory over repeated navigation"
+    ]
+  }
+]

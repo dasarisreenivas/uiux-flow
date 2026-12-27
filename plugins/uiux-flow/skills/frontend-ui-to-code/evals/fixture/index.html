@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><title>Library</title><label>Search <input id="q"></label><p id="status" role="status"></p><ul id="results"></ul>
+<script>
+const lookup = q => fetch('/lookup?q='+encodeURIComponent(q)).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json()})
+</script><script src="search.js"></script></html>

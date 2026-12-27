@@ -1,0 +1,15 @@
+{
+  "name": "uiux-flow",
+  "version": "3.0.1",
+  "description": "Design, build and animate frontend interfaces with an approval checkpoint.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "UIUX Flow",
+    "shortDescription": "Design first, approve, then build.",
+    "category": "Design",
+    "capabilities": ["Instructions"],
+    "defaultPrompt": ["Design and build a new page using my existing components.", "Design only. Prepare DESIGN.md for my dashboard.", "Implement my approved DESIGN.md."],
+    "brandColor": "#16675C"
+  }
+}
+
