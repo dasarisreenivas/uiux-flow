@@ -20,7 +20,7 @@ Record reusable names and resolved values for surfaces, text, actions, borders, 
 For each affected control or region map trigger, visible change, allowed action, focus destination, announcement and recovery. Include default, hover, focus, disabled, loading, empty, error and success as applicable. Distinguish an initial empty view from no results. For example, prevent duplicate submits while pending, preserve inputs on failure, associate errors with fields and focus the first invalid one. Cancel stale feedback on edits. Explain meaningful exclusions once.
 
 ## 5. Motion and handoff
-Include the motion plan alongside the decisions above in DESIGN.md. Include acceptance examples for the main path and a recovery path. In the approval summary describe the opening view and what changes on the primary action. Call out any new dependency or still-unverified assumption.
+For animated designs include [keyframe timelines](keyframes.md) with offsets, property values, easing, responsive variants and reduced motion. Include the motion plan alongside the decisions above in DESIGN.md. Include acceptance examples for the main path and a recovery path. In the approval summary describe the opening view and what changes on the primary action. Call out any new dependency or still-unverified assumption.
 
 Source notes: [structure](https://github.com/prathameshagrawal/design-anti-slop), [task visibility](https://github.com/LeoStehlik/no-slop-ui), [action states](https://github.com/flohoeller/affectui), [tokens](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [commerce](https://x.com/StanWebDev/status/2135265939671093508), [quick actions](https://x.com/bestsaasdesigns/status/2133872399930032381).
 

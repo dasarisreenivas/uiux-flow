@@ -1,10 +1,16 @@
-# UIUX Flow 4.2.0
+# UIUX Flow 4.3.0
+
+Animated designs now include keyframe timelines in DESIGN.md. Specify timing, intermediate poses, easing, interruption and reduced motion before implementation. Static designs stay static.
 
 UIUX Flow is a Codex plugin for auditing, designing and building frontend interfaces. Its `frontend-ui-to-code` skill reviews the existing product, documents design decisions in `DESIGN.md` and implements the approved scope.
 
-[Download the release](https://github.com/dasarisreenivas/uiux-flow/releases/tag/v4.2.0) · [AI Slop Remover](plugins/uiux-flow/skills/frontend-ui-to-code/references/ai-slop-remover.md) · [3D performance guide](plugins/uiux-flow/skills/frontend-ui-to-code/references/low-end-3d.md)
+[Keyframe design guide](plugins/uiux-flow/skills/frontend-ui-to-code/references/keyframes.md) · [AI Slop Remover](plugins/uiux-flow/skills/frontend-ui-to-code/references/ai-slop-remover.md) · [3D performance guide](plugins/uiux-flow/skills/frontend-ui-to-code/references/low-end-3d.md)
 
-## What's new in 4.2.0
+## What's new in 4.3.0
+
+The design handoff now maps staged motion to explicit checkpoints for CSS, gesture-driven interactions and coordinated Three.js tracks. The browser tests verify the example at four widths and check cancellation and reduced motion.
+
+## AI Slop Remover
 
 **AI Slop Remover** reviews spacing, typography, color, responsive layouts and navigation. It compares changes against the original interface to preserve distinctive brand details. It also checks keyboard access, text expansion and reduced motion.
 
@@ -24,16 +30,16 @@ The [Three.js helper](plugins/uiux-flow/skills/frontend-ui-to-code/scripts/three
 Use a signed-in Codex CLI with Git and permission to install plugins. Check `codex plugin marketplace list` first. If `uiux-flow` is already registered, check its source and revision before changing it.
 
 ```sh
-codex plugin marketplace add dasarisreenivas/uiux-flow --ref v4.2.0
+codex plugin marketplace add dasarisreenivas/uiux-flow --ref v4.3.0
 codex plugin add uiux-flow@uiux-flow
 codex plugin list
 ```
 
-Confirm that `uiux-flow@uiux-flow` is enabled at version `4.2.0`. Start a new Codex session in your project, type `$` and select `frontend-ui-to-code`.
+Confirm that `uiux-flow@uiux-flow` is enabled at version `4.3.0`. Start a new Codex session in your project, type `$` and select `frontend-ui-to-code`.
 
 ### Install from a local folder
 
-Download the **Source code (zip)** from the release and extract it. From the repository root containing `.agents`, `plugins` and this README, run the following commands. Keep the extracted folder in place.
+Download and extract **Source code (zip)** from the [4.3.0 release](https://github.com/dasarisreenivas/uiux-flow/releases/tag/v4.3.0). From the repository root containing `.agents`, `plugins` and this README, run the following commands. Keep the extracted folder in place.
 
 ```sh
 codex plugin marketplace add .
@@ -41,7 +47,7 @@ codex plugin add uiux-flow@uiux-flow
 codex plugin list
 ```
 
-The separate `UIUX-Flow-4.2.0.zip` asset contains the plugin itself for directory submission. Use the full source archive for local marketplace registration.
+The separate `UIUX-Flow-4.3.0.zip` asset contains the plugin itself for directory submission. Use the full source archive for local marketplace registration.
 
 ## Try it
 

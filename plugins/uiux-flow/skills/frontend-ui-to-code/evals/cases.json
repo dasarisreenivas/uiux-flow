@@ -243,5 +243,23 @@
       "Distinguish fill cost from CPU cost",
       "Label simulated devices"
     ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design only. Plan the animated transition from an assembled keyboard to an exploded view.",
+    "checks": [
+      "DESIGN.md includes coordinated keyframe offsets and values",
+      "Preserve orbit on interruption",
+      "Specify reduced motion and narrow screens",
+      "No frontend implementation"
+    ]
+  },
+  {
+    "mode": "design",
+    "prompt": "Design a static checkout without animation.",
+    "checks": [
+      "Record static choice",
+      "No decorative keyframes"
+    ]
   }
 ]

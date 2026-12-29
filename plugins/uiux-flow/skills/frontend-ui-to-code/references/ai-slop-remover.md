@@ -40,7 +40,7 @@ Check 320, 390, 768, 1024 and 1440 CSS px as applicable, a short landscape heigh
 
 ## Navigation and motion
 
-Map trigger, destination, active state, focus, scroll and interruption for forward, Back and rapid repeated navigation. Keep native links and history. Restore scroll on return and announce a changed view via its heading or route announcement. Keep the current location clear without motion.
+Check the [keyframe plan](keyframes.md) for competing tracks, unnecessary holds and abrupt interruption. Map trigger, destination, active state, focus, scroll and interruption for forward, Back and rapid repeated navigation. Keep native links and history. Restore scroll on return and announce a changed view via its heading or route announcement. Keep the current location clear without motion.
 Follow [motion](motion.md). For related views try a short crossfade. For a drawer use a small translation from its anchored edge and reverse on close. Set transform origin at the trigger for anchored menus. Avoid stacking transforms on the same element or transforming ancestors of fixed overlays. Cancel stale animations on reversal. Never delay navigation, trap focus in exiting content or rely solely on transitionend. Under reduced motion remove decorative travel and ensure the final state is immediately usable. Preserve static briefs.
 
 ## Three.js animation and page transitions

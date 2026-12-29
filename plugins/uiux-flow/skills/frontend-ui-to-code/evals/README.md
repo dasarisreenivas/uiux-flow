@@ -1,4 +1,5 @@
 # Controlled trials
+Run node evals/keyframes.cjs with Chrome and playwright-core to test the documented keyframe example.
 Run node evals/three-performance.mjs for the resolution controller. Append the absolute path to an existing three.module.js to include real instancing tests.
 Run node evals/cleanup.cjs with playwright-core and Chrome for 16 synthetic before/after checks covering overflow, text clipping, type inventory and reduced motion.
 For each search trial copy fixture/index.html and fixture/search.js.txt into a new scratch directory, renaming the latter search.js. It is intentionally defective starter text. Use only synthetic titles. Give each implementer the same isolated directory contents and case prompt. Run the harness after implementation. For motion run node evals/motion.cjs with the same browser prerequisites. It exercises the reference snippets, not generated apps.

@@ -2,6 +2,8 @@
 
 ## Planning
 
+Use the [keyframe handoff](keyframes.md) for timed motion, gesture progress, springs and coordinated 3D tracks.
+
 Treat ranges below as starting points. Tune to distance and task frequency. Reserve attention for consequence and orientation. Avoid replaying an entrance on background refresh. For a chart preserve series identity and domain, crossfade incompatible scales and keep exact values available. For shared-element transitions keep the origin recognizable and restore focus independently.
 For an expanding panel or route change, reverse during entry and navigate away during exit. Ensure no stale overlay captures input. For optimistic changes separate pending movement from confirmed feedback and rollback. Release a dragged item into its new position with an equivalent non-gesture path. Verify undo restores order without replaying siblings. Keep skeleton geometry stable through loading and failure.
 Every animation must guide attention, give feedback or show a change. Name its purpose, trigger, start and end states, timing, easing, interruption behavior and reduced-motion equivalent. Omit motion that serves none of these purposes. Keep inputs usable during entry. Never delay a real response to finish an effect.

@@ -1,6 +1,6 @@
 {
   "name": "uiux-flow",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "description": "Design, audit and build interfaces with AI Slop Remover, including low-end desktop and mobile 3D optimization.",
   "skills": "./skills/",
   "interface": {
