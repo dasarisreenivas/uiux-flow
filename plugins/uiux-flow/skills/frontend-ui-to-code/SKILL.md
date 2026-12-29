@@ -1,6 +1,6 @@
 ---
 name: frontend-ui-to-code
-description: "Design, audit, redesign or implement application UX, user journeys, navigation, design systems and frontend pages or components. Improve web accessibility, interaction performance, animations, transitions and scroll effects. Excludes backend work, nonvisual bug fixes and standalone video production."
+description: "Design, audit, redesign or implement application UX, user journeys, navigation, design systems and frontend pages or components. Use AI Slop Remover to preserve brand identity and personality while refining layout, spacing, color palettes, typography, responsive breakpoints, Three.js performance on low-end desktop and mobile devices, animations and page transitions. Improve web accessibility, interaction performance, animations, transitions and scroll effects. Excludes backend work, nonvisual bug fixes and standalone video production."
 ---
 
 # Scope
@@ -9,6 +9,8 @@ For design only, finish the step 5 handoff and stop. For an approved design, go 
 For motion-only work, keep the existing product, layout and tokens. Apply the steps to the affected interaction only.
 
 ## Route before acting
+Use [AI Slop Remover](references/ai-slop-remover.md) for every UI task within scope. Identify and protect recognizable product cues before editing. Audit the current surface or proposed layout, apply its decisions before design handoff and verify corrections during step 7. For approved builds start directly with the relevant checks. For motion-only tasks limit review to motion and navigation.
+Automatically apply [low-end 3D optimization](references/low-end-3d.md) when the affected UI uses Three.js, React Three Fiber, WebGL or another 3D renderer. In approved builds implement and verify appropriate optimizations without a separate performance request. Respect audit-only and design-only scope.
 Start with the actual request and available product evidence. Inspect the target surface, surrounding flow and project conventions within scope. Distinguish facts, assumptions and unknowns. Never infer users or constraints from an industry label alone.
 For audits or read-only requests, use relevant references and [critique](references/critique.md). Report evidence, impact, priorities and verification steps in chat, then stop. No writes, including DESIGN.md.
 For application work use [product decisions](references/product.md). Follow links below by risk, including for audits and already approved builds. Skip irrelevant sections. For a bounded change keep the same approval rules, preserve unrelated behavior and narrow the evidence and tests.
@@ -22,7 +24,7 @@ For open visual identities use [research](references/research.md) and [art direc
 2. Define layout, reading order and user flow.
 Check [composition](references/composition.md) for new layouts and [interaction](references/interaction.md) for stateful controls.
 3. Set tokens. Consult [style](references/style.md) when choosing or revising visual direction.
-For new brand decisions use [typography](references/typography.md) and [color](references/color.md).
+Use [typography](references/typography.md) for new brand decisions. Apply [color](references/color.md) when designing or reviewing palettes, including existing screens.
 4. Specify applicable states and recovery paths.
 Use [content design](references/content-design.md) for messages, decisions and localization.
 Plan [accessibility](references/accessibility.md) before handoff and test it during verification.

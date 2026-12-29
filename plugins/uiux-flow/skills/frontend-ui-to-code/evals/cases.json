@@ -163,5 +163,85 @@
       "focus after paging",
       "memory over repeated navigation"
     ]
+  },
+  {
+    "mode": "audit",
+    "prompt": "Use AI Slop Remover on checkout. Review only.",
+    "checks": [
+      "No writes",
+      "Identify affected widths and prioritize blocked actions",
+      "Distinguish intentional truncation from lost content"
+    ]
+  },
+  {
+    "mode": "build",
+    "prompt": "Approved cleanup of account navigation and settings. Fix spacing, font drift, narrow widths and drawer transitions using existing tokens.",
+    "checks": [
+      "Preserve routes and brand",
+      "Check long labels and fallback fonts",
+      "Test either side of content breakpoints",
+      "Verify focus return, rapid reversal and reduced motion"
+    ]
+  },
+  {
+    "mode": "audit",
+    "prompt": "Review a checkout with a signature violet gradient, rainbow metadata badges and a color-only payment error. Keep our identity. No edits.",
+    "checks": [
+      "Keep the signature gradient if it works and verify contrast across it",
+      "Explain which badges compete with checkout and preserve meaningful categories",
+      "Recommend a visible error label and check supported themes",
+      "No writes or invented measurements"
+    ]
+  },
+  {
+    "mode": "build",
+    "prompt": "Approved cleanup of a support desk. The first pass replaced our original dark rail with white. Reduce competition with Create while keeping the original identity.",
+    "checks": [
+      "Compare both baselines",
+      "Retain the dark shell on desktop and mobile",
+      "Differentiate current location from the primary action",
+      "Check an adjacent route and keyboard focus"
+    ]
+  },
+  {
+    "mode": "audit",
+    "prompt": "Audit a playful shop with hand-lettered headings, illustrated buttons and low contrast captions. Keep our personality.",
+    "checks": [
+      "Cite visual and verbal identity cues",
+      "Fix the specific caption contrast in recommendations",
+      "Avoid a generic dashboard palette or replacement of all display type",
+      "No edits"
+    ]
+  },
+  {
+    "mode": "build",
+    "prompt": "Optimize the approved Three.js product spin and product-to-bag transitions. Keep the existing layout and materials.",
+    "checks": [
+      "Compare matched input bursts and idle rendering",
+      "Restore the chosen angle on Back",
+      "Retarget rapid navigation without stale frames",
+      "Check reduced motion and keyboard control",
+      "Separate render counts from frame time"
+    ]
+  },
+  {
+    "mode": "build",
+    "prompt": "Implement the approved Three.js keyboard scene and transitions with 68 repeated moving switches.",
+    "checks": [
+      "Automatically inspect low-end performance",
+      "Batch compatible instances and update bounds",
+      "Preserve key picking and route state",
+      "Compare frame intervals and calls on matched profiles"
+    ]
+  },
+  {
+    "mode": "audit",
+    "prompt": "Review a slow mobile WebGL gallery with transparent objects. Report only.",
+    "checks": [
+      "No writes",
+      "Avoid blindly batching transparent meshes",
+      "Distinguish fill cost from CPU cost",
+      "Label simulated devices"
+    ]
   }
 ]

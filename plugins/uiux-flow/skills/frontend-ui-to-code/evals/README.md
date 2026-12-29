@@ -1,4 +1,6 @@
 # Controlled trials
+Run node evals/three-performance.mjs for the resolution controller. Append the absolute path to an existing three.module.js to include real instancing tests.
+Run node evals/cleanup.cjs with playwright-core and Chrome for 16 synthetic before/after checks covering overflow, text clipping, type inventory and reduced motion.
 For each search trial copy fixture/index.html and fixture/search.js.txt into a new scratch directory, renaming the latter search.js. It is intentionally defective starter text. Use only synthetic titles. Give each implementer the same isolated directory contents and case prompt. Run the harness after implementation. For motion run node evals/motion.cjs with the same browser prerequisites. It exercises the reference snippets, not generated apps.
 
 Run cases.json prompts in separate clean sessions with matched model, tools, project, data and time allowance. Give the implementer only the prompt and relevant fixture. Keep expectations for the reviewer. For automatic routing supply the prompt without naming the skill and observe invocation. Explicit invocation tests behavior only. Avoid unrelated changes. Use temporary copies for edits, no real transactions. Compare unguided, prior and candidate versions where available. Repeat and blind the reviewer to condition before drawing general conclusions.
